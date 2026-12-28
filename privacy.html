@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>隐私政策 / Privacy Policy — ChatGPT Turn Exporter | 风柳骑士</title>
+    <meta
+      name="description"
+      content="ChatGPT Turn Exporter (Open Source & Pro) Privacy Policy. 100% local-first processing, zero conversation upload, minimal permissions."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <style>
+      .policy-main {
+        padding: 48px 0 64px;
+      }
+      .policy-card {
+        background: var(--fl-bg-surface);
+        border: 1px solid var(--fl-border);
+        border-radius: 8px;
+        padding: 28px;
+        margin-bottom: 24px;
+      }
+      .policy-card h1 {
+        font-size: 26px;
+        margin-bottom: 8px;
+      }
+      .policy-card h2 {
+        font-size: 18px;
+        margin: 24px 0 10px;
+        padding-top: 16px;
+        border-top: 1px solid var(--fl-border);
+      }
+      .policy-card h2:first-of-type {
+        border-top: none;
+        padding-top: 0;
+      }
+      .policy-card p,
+      .policy-card li {
+        font-size: 14px;
+        color: var(--fl-text-secondary);
+        margin-bottom: 8px;
+      }
+      .policy-card ul {
+        padding-left: 20px;
+        margin-bottom: 12px;
+      }
+      .policy-meta {
+        font-family: var(--fl-font-mono);
+        font-size: 12px;
+        color: var(--fl-accent);
+        margin-bottom: 16px;
+      }
+      .lang-jump {
+        display: inline-flex;
+        gap: 12px;
+        margin-bottom: 20px;
+        font-size: 13px;
+        font-weight: 600;
+      }
+      .lang-jump a {
+        color: var(--fl-accent);
+      }
+    </style>
+  </head>
+  <body>
+    <header class="nav">
+      <div class="container nav-inner">
+        <a href="./index.html" class="brand">
+          <svg viewBox="0 0 40 40" width="26" height="26" fill="none" aria-label="风柳骑士">
+            <path fill="currentColor" d="M1 4H38L32 12H9ZM9 16H30L24 24H17Z" />
+            <path fill="var(--fl-accent)" d="M17 28H32L24 38Z" />
+          </svg>
+          <span class="brand-name">ChatGPT Turn Exporter</span>
+        </a>
+        <nav class="nav-links">
+          <a href="./index.html">返回首页</a>
+          <a href="#en">English Version</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="policy-main">
+      <div class="container">
+        <div class="lang-jump">
+          <a href="#zh">中文隐私政策</a>
+          <span>·</span>
+          <a href="#en">English Privacy Policy</a>
+        </div>
+
+        <article id="zh" class="policy-card">
+          <h1>隐私政策（Privacy Policy）</h1>
+          <p class="policy-meta">生效日期：2026-12-28 · 适用产品：ChatGPT Turn Exporter（开源版 &amp; Pro 版）</p>
+
+          <h2>1. 核心隐私承诺（100% 本地优先）</h2>
+          <p>
+            ChatGPT Turn Exporter 是一款<strong>纯本地运行</strong>的浏览器扩展。所有 Markdown 转换、SVG/PNG 渲染、动态交互组件（DIL）提取与 ZIP 打包操作均 100% 在你的本地浏览器内存中完成。
+          </p>
+          <ul>
+            <li>我们<strong>绝不收集、存储、上传或转售</strong>你的任何 ChatGPT 对话内容、提问记录、回答正文、图片或附件。</li>
+            <li>我们<strong>绝不记录、持久化或外传</strong>你的 ChatGPT 登录态（Cookie、<code>accessToken</code> 或账号 ID）。在提取当前轮次动态交互组件时，会话凭据仅在单次同源请求的内存作用域中临时使用，用完即释放。</li>
+            <li>本扩展不含任何第三方广告、行为追踪脚本（Analytics）或远程动态执行代码。</li>
+          </ul>
+
+          <h2>2. 权限使用说明（最小权限原则）</h2>
+          <ul>
+            <li>
+              <strong><code>storage</code> 权限</strong>：仅用于在浏览器本地保存你的偏好配置（PNG 缩放倍率、是否打包组件源码、YAML Frontmatter 开关、调试模式）、免费版体验次数以及 Pro 版的本地授权缓存状态。
+            </li>
+            <li>
+              <strong>页面访问权限（<code>chatgpt.com</code> / <code>chat.openai.com</code>）</strong>：仅用于在 ChatGPT 对话页面挂载导出按钮，并在你主动点击导出时读取当前对话 DOM 与同源对话数据。
+            </li>
+            <li>
+              <strong>授权网关域名权限（仅 Pro 版）</strong>：仅在你主动输入 Pro 激活码、解绑本机设备或每隔 7 天进行后台静默授权复检时向授权网关发起 HTTPS 请求。
+            </li>
+          </ul>
+
+          <h2>3. Pro 版授权校验数据传输白名单</h2>
+          <p>Pro 版在激活、静默复检或解绑设备时，发送至授权网关的请求仅包含以下最小字段：</p>
+          <ul>
+            <li>你主动输入的激活码（<code>licenseKey</code>）</li>
+            <li>扩展首次安装时在本地随机生成的匿名设备 UUID（<code>deviceId</code>，非硬件指纹）</li>
+            <li>浏览器与操作系统大类（例如 <code>Chrome / macOS</code>），仅用于在设备管理时辅助识别</li>
+          </ul>
+          <p>上述请求不包含任何 ChatGPT URL、对话标题、正文内容或个人身份信息。</p>
+
+          <h2>4. 联系我们</h2>
+          <p>
+            如对本隐私政策有任何疑问，请通过 GitHub 开源仓库提交 Issue：
+            <a href="https://github.com/liukaiyang11/fengliu-chatgpt-exporter/issues" target="_blank" rel="noopener" style="color: var(--fl-accent);">
+              github.com/liukaiyang11/fengliu-chatgpt-exporter/issues
+            </a>
+          </p>
+        </article>
+
+        <article id="en" class="policy-card">
+          <h1>Privacy Policy (English)</h1>
+          <p class="policy-meta">Effective Date: 2026-12-28 · Applies to: ChatGPT Turn Exporter (Open Source &amp; Pro)</p>
+
+          <h2>1. Local-First Privacy Commitment</h2>
+          <p>
+            ChatGPT Turn Exporter is a <strong>100% local-first</strong> browser extension. All DOM-to-Markdown conversion, SVG/PNG rendering, interactive widget (DIL) extraction, and native ZIP packaging run exclusively inside your local browser.
+          </p>
+          <ul>
+            <li>We <strong>never collect, store, transmit, or sell</strong> your ChatGPT conversations, prompts, responses, images, or exported files.</li>
+            <li>We <strong>never log, persist, or transmit</strong> your ChatGPT session credentials (cookies, <code>accessToken</code>, or account ID). When extracting sandboxed interactive widgets, session credentials are accessed strictly in-memory for same-origin requests to ChatGPT and immediately discarded.</li>
+            <li>The extension contains no ads, no third-party analytics/telemetry, and no remotely hosted executable code.</li>
+          </ul>
+
+          <h2>2. Permissions &amp; Minimal Scope</h2>
+          <ul>
+            <li>
+              <strong><code>storage</code></strong>: Stores user preferences locally (PNG scale, widget source bundling, YAML Frontmatter toggle, debug toggle), free trial export count, and cached Pro license status.
+            </li>
+            <li>
+              <strong>Site Access (<code>https://chatgpt.com/*</code>, <code>https://chat.openai.com/*</code>)</strong>: Used solely to render diagram and turn export buttons on ChatGPT pages and export the content you explicitly click to download.
+            </li>
+            <li>
+              <strong>License Gateway Host Permission (Pro version only)</strong>: Used solely when you manually activate/deactivate a Pro license key or during periodic 7-day background license validation.
+            </li>
+          </ul>
+
+          <h2>3. Pro License Validation Payload</h2>
+          <p>When validating a Pro license, only the following minimal fields are transmitted over HTTPS:</p>
+          <ul>
+            <li>The license key you entered (<code>licenseKey</code>)</li>
+            <li>A locally generated random UUID (<code>deviceId</code>, not a hardware fingerprint)</li>
+            <li>Generic browser/OS label (e.g., <code>Chrome / macOS</code>)</li>
+          </ul>
+          <p>No conversation text, page URLs, browsing history, or personal identifiers are ever transmitted.</p>
+
+          <h2>4. Limited Use Disclosure &amp; Contact</h2>
+          <p>
+            The use of information received from browser APIs adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements. For privacy inquiries, please open an issue at
+            <a href="https://github.com/liukaiyang11/fengliu-chatgpt-exporter/issues" target="_blank" rel="noopener" style="color: var(--fl-accent);">
+              github.com/liukaiyang11/fengliu-chatgpt-exporter/issues
+            </a>.
+          </p>
+        </article>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>© 2026 风柳骑士 (Fengliu) · ChatGPT Turn Exporter</span>
+        <a href="./index.html">返回官网首页</a>
+      </div>
+    </footer>
+  </body>
+</html>
