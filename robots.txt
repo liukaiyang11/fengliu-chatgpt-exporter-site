@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://liukaiyang11.github.io/fengliu-chatgpt-exporter-site/sitemap.xml
